@@ -1,0 +1,51 @@
+export default {
+  "context.accessProvider.loginInWithWallet": "Log In With Wallet",
+  "context.accessProvider.tagline": "Turn Creativity into Crypto with {projectName}.",
+  "context.accessProvider.about": "About",
+  "context.accessProvider.privacy": "Privacy",
+  "context.accessProvider.terms": "Terms",
+  "context.accessProvider.help": "Help",
+  "context.accessProvider.contact": "Contact",
+
+  "context.walletProvider.connectWallet": "Connect Wallet",
+  "context.walletProvider.switchChain": "Switch Chain",
+  "context.walletProvider.signMessage": "Sign Message",
+  "context.walletProvider.manageWallet": "Manage Wallet",
+
+  // PWA Components
+  "pwa.install.title": "Add {projectName} to Home Screen",
+  "pwa.install.iosInstructions": "To install this app on your iPhone/iPad, tap the Share button in Safari, then select \"Add to Home Screen\".",
+  "pwa.install.addToHomeScreen": "Add to Home Screen",
+  "pwa.install.description": "Install this app for a better experience and offline access.",
+  "pwa.install.cancel": "Cancel",
+  "pwa.install.install": "Install",
+  "pwa.update.title": "New version available!",
+  "pwa.update.description": "Click reload to update",
+  "pwa.update.reload": "Reload",
+
+  // Version Checker
+  "version.updating": "Updating app...",
+  "version.newVersionAvailable": "New version available!",
+  "version.clearingCaches": "Clearing caches and reloading...",
+  "version.refreshToUpdate": "Refresh to get the latest updates",
+  "version.later": "Later",
+  "version.updatingButton": "Updating...",
+  "version.updateButton": "Update",
+
+  // Onboarding Provider
+  "context.onboardingProvider.A.title": "Welcome to {highlight}",
+  "context.onboardingProvider.A.highlight": "Boom",
+  "context.onboardingProvider.A.subtitle": "This is your home to experience all things video memecoin!",
+  "context.onboardingProvider.B.title": "Slide your video and {highlight} {continue}",
+  "context.onboardingProvider.B.highlight": "enjoy",
+  "context.onboardingProvider.B.continue": "buying and selling",
+  "context.onboardingProvider.B.subtitle": "Get the chance to buy and sell tokens just by sliding your streaming video!",
+  "context.onboardingProvider.C.title": "Trade {highlight}",
+  "context.onboardingProvider.C.highlight": "as you go",
+  "context.onboardingProvider.C.subtitle": "Discover, search, and check Solana memecoin. Easy to use!",
+  "context.onboardingProvider.D.title": "{highlight} {continue}",
+  "context.onboardingProvider.D.highlight": "Easy",
+  "context.onboardingProvider.D.continue": "Recharge and Withdrawal",
+  "context.onboardingProvider.D.subtitle": "Easily recharge and withdraw funds!",
+  "context.onboardingProvider.D.getStarted": "Get Started",
+}

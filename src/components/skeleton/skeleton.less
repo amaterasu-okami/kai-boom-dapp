@@ -1,0 +1,276 @@
+/* 基礎骨架屏樣式 */
+.skeleton {
+  background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+  background-size: 200% 100%;
+  border-radius: 4px;
+  display: inline-block;
+}
+
+/* 變體樣式 */
+.text {
+  border-radius: 4px;
+}
+
+.rectangular {
+  border-radius: 8px;
+}
+
+.circular {
+  border-radius: 50%;
+}
+
+/* 動畫效果 */
+.pulse {
+  animation: skeleton-pulse 1.5s ease-in-out infinite;
+}
+
+.wave {
+  animation: skeleton-wave 1.5s linear infinite;
+}
+
+.none {
+  animation: none;
+}
+
+/* 骨架屏卡片 */
+.skeletonCard {
+  border-radius: 12px;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.skeletonCardContent {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* 視頻列表骨架屏 */
+.videoListSkeleton {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 16px;
+  padding: 16px;
+}
+
+.videoItem {
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.videoInfo {
+  padding: 12px;
+}
+
+.videoMeta {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.videoText {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+/* 交易頁面骨架屏 */
+.tradingSkeleton {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.tradingHeader {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.chartArea {
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.tradingControls {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.controlRow {
+  display: flex;
+  gap: 16px;
+  justify-content: space-between;
+}
+
+.tradingHistory {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.historyItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  background: #f9f9f9;
+  border-radius: 8px;
+}
+
+/* 用戶資料骨架屏 */
+.profileSkeleton {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.profileHeader {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.profileInfo {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.profileStats {
+  display: flex;
+  gap: 16px;
+  justify-content: space-around;
+}
+
+.statItem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.profileTabs {
+  display: flex;
+  gap: 16px;
+  border-bottom: 1px solid #e0e0e0;
+  padding-bottom: 16px;
+}
+
+/* 創建頁面骨架屏 */
+.createSkeleton {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  padding: 16px;
+  gap: 16px;
+}
+
+.createHeader {
+  text-align: center;
+}
+
+.createCamera {
+  flex: 1;
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.createControls {
+  position: absolute;
+  bottom: 32px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 24px;
+  align-items: center;
+}
+
+.createModes {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  padding: 16px;
+}
+
+/* 動畫定義 */
+@keyframes skeleton-pulse {
+  0% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.4;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+@keyframes skeleton-wave {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+/* 響應式設計 */
+@media (max-width: 768px) {
+  .videoListSkeleton {
+    grid-template-columns: 1fr;
+    padding: 8px;
+    gap: 12px;
+  }
+
+  .tradingSkeleton {
+    padding: 12px;
+    gap: 16px;
+  }
+
+  .controlRow {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .profileStats {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .profileTabs {
+    overflow-x: auto;
+    flex-wrap: nowrap;
+  }
+}
+
+/* 深色主題支持 */
+@media (prefers-color-scheme: dark) {
+  .skeleton {
+    background: linear-gradient(90deg, #2a2a2a 25%, #3a3a3a 50%, #2a2a2a 75%);
+  }
+
+  .skeletonCard,
+  .videoItem {
+    background: #1a1a1a;
+    box-shadow: 0 2px 8px rgba(255, 255, 255, 0.1);
+  }
+
+  .historyItem {
+    background: #2a2a2a;
+  }
+
+  .profileTabs {
+    border-bottom-color: #3a3a3a;
+  }
+}

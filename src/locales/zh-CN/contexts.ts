@@ -1,0 +1,51 @@
+export default {
+  "context.accessProvider.loginInWithWallet": "使用钱包登录",
+  "context.accessProvider.tagline": "用{projectName}将创意转化为加密货币。",
+  "context.accessProvider.about": "关于",
+  "context.accessProvider.privacy": "隐私",
+  "context.accessProvider.terms": "条款",
+  "context.accessProvider.help": "帮助",
+  "context.accessProvider.contact": "联系",
+
+  "context.walletProvider.connectWallet": "连接钱包",
+  "context.walletProvider.switchChain": "切换链",
+  "context.walletProvider.signMessage": "签名消息",
+  "context.walletProvider.manageWallet": "管理钱包",
+
+  // PWA Components
+  "pwa.install.title": "将{projectName}添加到主屏幕",
+  "pwa.install.iosInstructions": "要在iPhone/iPad上安装此应用，请点击Safari中的分享按钮，然后选择“添加到主屏幕”。",
+  "pwa.install.addToHomeScreen": "添加到主屏幕",
+  "pwa.install.description": "安装此应用以获得更好的体验和离线访问。",
+  "pwa.install.cancel": "取消",
+  "pwa.install.install": "安装",
+  "pwa.update.title": "有新版本可用！",
+  "pwa.update.description": "点击重新加载以更新",
+  "pwa.update.reload": "重新加载",
+
+  // Version Checker
+  "version.updating": "正在更新应用...",
+  "version.newVersionAvailable": "有新版本可用！",
+  "version.clearingCaches": "正在清除缓存并重新加载...",
+  "version.refreshToUpdate": "刷新以获取最新更新",
+  "version.later": "稍后",
+  "version.updatingButton": "更新中...",
+  "version.updateButton": "更新",
+
+  // Onboarding Provider
+  "context.onboardingProvider.A.title": "欢迎来到 {highlight}",
+  "context.onboardingProvider.A.highlight": "Boom",
+  "context.onboardingProvider.A.subtitle": "这里是您体验所有视频模因币的家园！",
+  "context.onboardingProvider.B.title": "滑动您的视频并 {highlight} {continue}",
+  "context.onboardingProvider.B.highlight": "享受",
+  "context.onboardingProvider.B.continue": "买卖交易",
+  "context.onboardingProvider.B.subtitle": "通过滑动您的流媒体视频获得买卖代币的机会！",
+  "context.onboardingProvider.C.title": "{highlight}交易",
+  "context.onboardingProvider.C.highlight": "随时随地",
+  "context.onboardingProvider.C.subtitle": "发现、搜索和查看 Solana 模因币，易于使用！",
+  "context.onboardingProvider.D.title": "{highlight} {continue}",
+  "context.onboardingProvider.D.highlight": "简单",
+  "context.onboardingProvider.D.continue": "充值和提现",
+  "context.onboardingProvider.D.subtitle": "轻松充值和提取资金！",
+  "context.onboardingProvider.D.getStarted": "立即进入",
+}

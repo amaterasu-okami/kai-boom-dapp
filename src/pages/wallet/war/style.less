@@ -1,0 +1,78 @@
+.volume-war-page {
+  .ranking-item {
+    transition: background-color 0.2s ease;
+
+    &:hover {
+      background-color: rgba(17, 24, 39, 0.3);
+    }
+  }
+
+  .current-user-card {
+    background: linear-gradient(
+      135deg,
+      rgba(139, 92, 246, 0.1) 0%,
+      rgba(59, 130, 246, 0.1) 100%
+    );
+    border: 1px solid rgba(139, 92, 246, 0.3);
+  }
+
+  .prize-pool-card {
+    background: linear-gradient(
+      135deg,
+      rgba(245, 158, 11, 0.1) 0%,
+      rgba(251, 191, 36, 0.1) 100%
+    );
+    border: 1px solid rgba(245, 158, 11, 0.3);
+  }
+}
+
+.search-input-war {
+  transition: all 0.2s ease;
+
+  &:focus {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(139, 92, 246, 0.2);
+  }
+}
+
+/* 滚动条样式 */
+.war-ranking-list {
+  &::-webkit-scrollbar {
+    width: 4px;
+  }
+
+  &::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  &::-webkit-scrollbar-thumb {
+    background: #4b5563;
+    border-radius: 2px;
+  }
+
+  &::-webkit-scrollbar-thumb:hover {
+    background: #6b7280;
+  }
+}
+
+/* 简化的台子悬停效果 */
+.podium-hover {
+  transition: transform 0.2s ease;
+
+  &:hover {
+    transform: translateY(-2px);
+  }
+}
+
+/* 移除过度复杂的动画 */
+.crown-glow {
+  animation: none;
+  display: inline-block;
+}
+
+/* 简化的文字样式 */
+.podium-hover + * {
+  .text-white {
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.8);
+  }
+}

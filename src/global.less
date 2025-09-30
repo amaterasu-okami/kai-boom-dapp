@@ -1,0 +1,84 @@
+@import "./styles/variables.less";
+@import url(./tailwind.css);
+
+:root {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-size-adjust: 100%;
+  -webkit-tap-highlight-color: rgba(0, 0, 0, 0%);
+  -webkit-overflow-scrolling: touch;
+  transform: translateZ(0);
+  will-change: transform;
+  overflow: hidden;
+  background-color: rgba(0, 0, 0, 1);
+}
+
+body {
+  margin: 0;
+  color: var(--vn-text-color-primary);
+  background-color: rgba(0, 0, 0, 1);
+  transition: all 0.1s ease-in-out;
+  transform: translateZ(0);
+  will-change: transform;
+  overflow: hidden;
+  user-select: none;
+}
+
+ol,
+ul {
+  display: contents;
+}
+
+ol,
+ul,
+li {
+  padding: 0;
+  margin: 0;
+  list-style-position: inside;
+}
+
+* {
+  font-family: "Urbanist Variable", "Noto Sans Variable", "SF Pro Text",
+    sans-serif;
+  text-rendering: optimizelegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  box-sizing: border-box;
+  text-size-adjust: 100%;
+  -webkit-tap-highlight-color: rgba(0, 0, 0, 0%);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  vertical-align: initial !important;
+}
+
+::-webkit-scrollbar {
+  width: 0;
+  height: 5px;
+  border-radius: 3px;
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  border-radius: 3px;
+  background: #55555a;
+}
+
+::-webkit-scrollbar-track-piece {
+  background: transparent;
+}
+
+/* 滚动条隐藏工具类 */
+.scrollbar-hide {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Opera */
+}
